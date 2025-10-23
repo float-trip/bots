@@ -1,0 +1,28 @@
+rdrama:
+  url: "https://rdrama.net"
+wpd:
+  url: "https://watchpeoplelive.tv"
+marseygen:
+  rdrama:
+    token: CHANGE_ME
+  wpd:
+    token: CHANGE_ME
+bussyboy:
+  token: CHANGE_ME
+  num_candidates: 10
+  prompt_token_limit: 1024
+  comments_per_run: 2
+  runs_per_hour: 0.125
+  username: Bussy-boy
+  fake_usernames:
+    - HedgehogInTheFog
+    - metameltdown
+    - jpeg_marsey
+    - hyperMarsey
+    - snaccident
+    - bussy_in_the_bardo
+    - no_drama_only_vibes
+    - GodsStrongestMarsey
+  ignore_user_ids:
+    - 3776
+data_dir: CHANGE_ME
